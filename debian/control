@@ -277,6 +277,9 @@ Recommends:
     network-manager-config-connectivity-pop,
 # AppImage dependency
     libfuse2,
+# SPICE VM guest agents
+    spice-vdagent,
+    spice-webdavd,
 Conflicts: system76-desktop
 
 Package: pop-desktop-raspi
