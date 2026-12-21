@@ -31,6 +31,8 @@ Depends:
     base-passwd,
     bash,
     bsdutils,
+# Workaround for dracut-core recommending 3cpio first but requiring cpio
+    cpio,
     dash,
     debconf,
     debianutils,
