@@ -347,6 +347,10 @@ Recommends:
     thunderbird,
 # Plugins
     libreoffice-cosmic,
+# Qt theme
+    breeze-icon-theme,
+    qt5ct,
+    qt6ct,
 
 #
 # Transitional packaging:
